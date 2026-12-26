@@ -122,6 +122,10 @@ unknown、token 为 0——字段映射待补，已知边界在案。2026-10-21 
 - [dsh-guardrail](https://github.com/weft-audit/dsh-guardrail) —
   双清单护栏，15 例测试全 PASS，Windows/Linux 双规则集。
 
+## 架构更新
+
+- [2026-12-26 架构更新证据边界](docs/reports/2026-12-26-architecture-refresh.md) — 只记录更新设计、外部接口参考和未验证边界。
+
 ## 其它
 
 - [metrics.md](metrics.md) — 量化账本，每行挂口径
