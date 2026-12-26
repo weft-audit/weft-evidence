@@ -1,0 +1,6 @@
+{
+  "intent_id": "intent:demo-001",
+  "text": "根据 evidence:v1 生成只读报告",
+  "version": 1,
+  "owner_approval": "approved_read_only"
+}

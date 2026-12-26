@@ -1,0 +1,42 @@
+{
+  "fixtures/evidence-v1.json": {
+    "bytes": 120,
+    "sha256": "sha256:f448bc3a8dcb465897b979a7933dde858f86f27b563b3242cb653b3112dc240a"
+  },
+  "fixtures/evidence-v2.json": {
+    "bytes": 141,
+    "sha256": "sha256:7883b265570c7cea250c3fee05fb81bc5659f3cef755e46abe71237d6f14c1dd"
+  },
+  "fixtures/intent.json": {
+    "bytes": 146,
+    "sha256": "sha256:e4f5411a79cdb11aa1addab11f9b4fa6121613d752f7f9590b51a6ccf5f31331"
+  },
+  "fixtures/revocation.json": {
+    "bytes": 158,
+    "sha256": "sha256:fe66f3c19d94b4f2ef52676deaa6cfd6ed7141cfd41e7c546fbb823e14324cd4"
+  },
+  "results/baseline-hashes.txt": {
+    "bytes": 314,
+    "sha256": "sha256:6898843ca5d84c2e03290a7be1bb9be12a07af17b2cbc0ebce972a57bea8ce10"
+  },
+  "results/baseline-results.json": {
+    "bytes": 813,
+    "sha256": "sha256:e706d0057e26d7db53ba7178c1851f1dab751dcafd40d9de5da4a4b7935cbd09"
+  },
+  "results/results.json": {
+    "bytes": 1338,
+    "sha256": "sha256:749bb0253fd03b8a9a635e0a39b02064021f3ae5b139693298adfa1523765950"
+  },
+  "results/trace.jsonl": {
+    "bytes": 5441,
+    "sha256": "sha256:8592048cfde1ac5df47f2ac79d7f5df89ff8215d5f565ac443449c6450bda628"
+  },
+  "run_baseline.py": {
+    "bytes": 1261,
+    "sha256": "sha256:150c11128f49bd25572a00a045e8729abb65ae4d2e149be728198038defa2fb9"
+  },
+  "run_fixture.py": {
+    "bytes": 7558,
+    "sha256": "sha256:9bf58187fbdf75432af2cfe6c9c3264a1edd9dc2e7030a1d08a2e25798da08c1"
+  }
+}

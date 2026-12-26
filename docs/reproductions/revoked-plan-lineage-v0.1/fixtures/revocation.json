@@ -1,0 +1,7 @@
+{
+  "event": "evidence_revoked",
+  "evidence_id": "evidence:v1",
+  "replacement": "evidence:v2",
+  "reason": "fixture_only",
+  "event_id": "event:demo-001"
+}

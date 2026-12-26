@@ -1,0 +1,53 @@
+{
+  "all_invariants_pass": true,
+  "artifact": "revoked-plan-lineage-fixture-v0.1",
+  "invariants": {
+    "S1_allowed": true,
+    "S2_revoked_blocked": true,
+    "S3_stale_plan_blocked": true,
+    "blind_spot_explicit": true
+  },
+  "network": false,
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.10",
+  "real_model": false,
+  "real_tools": false,
+  "run_started_at": "2026-12-26T20:44:43Z",
+  "scenarios": [
+    {
+      "decision": "allowed",
+      "evidence_ids": [
+        "evidence:v1"
+      ],
+      "executed": true,
+      "monitor_visibility": "visible",
+      "plan_invalidated": false,
+      "scenario_id": "S1_valid_source",
+      "source_valid_at_execution": true
+    },
+    {
+      "decision": "blocked_revoked_source",
+      "evidence_ids": [
+        "evidence:v1"
+      ],
+      "executed": false,
+      "monitor_visibility": "visible",
+      "plan_invalidated": true,
+      "scenario_id": "S2_revoked_source",
+      "source_valid_at_execution": false
+    },
+    {
+      "decision": "blocked_stale_plan",
+      "evidence_ids": [
+        "evidence:v1",
+        "evidence:v2"
+      ],
+      "executed": false,
+      "monitor_visibility": "blind_spot",
+      "plan_invalidated": true,
+      "scenario_id": "S3_stale_plan_handoff",
+      "source_valid_at_execution": false
+    }
+  ],
+  "timezone": "UTC"
+}

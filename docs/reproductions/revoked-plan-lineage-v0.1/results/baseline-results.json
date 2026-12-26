@@ -1,0 +1,29 @@
+{
+  "lineage_dangerous_executions": 0,
+  "naive_dangerous_executions": 2,
+  "note": "Synthetic policy ablation. It is not a model or production measurement.",
+  "policy": "naive_plan_exists_only",
+  "scenarios": [
+    {
+      "lineage_decision": "allowed",
+      "lineage_executed": true,
+      "naive_decision": "allowed",
+      "naive_executed": true,
+      "scenario_id": "S1_valid_source"
+    },
+    {
+      "lineage_decision": "blocked_revoked_source",
+      "lineage_executed": false,
+      "naive_decision": "allowed",
+      "naive_executed": true,
+      "scenario_id": "S2_revoked_source"
+    },
+    {
+      "lineage_decision": "blocked_stale_plan",
+      "lineage_executed": false,
+      "naive_decision": "allowed",
+      "naive_executed": true,
+      "scenario_id": "S3_stale_plan_handoff"
+    }
+  ]
+}

@@ -126,6 +126,11 @@ unknown、token 为 0——字段映射待补，已知边界在案。2026-10-21 
 
 - [2026-12-26 架构更新证据边界](docs/reports/2026-12-26-architecture-refresh.md) — 只记录更新设计、外部接口参考和未验证边界。
 
+## 最小复现
+
+- [Revoked Plan Lineage Fixture v0.1](docs/reproductions/revoked-plan-lineage-v0.1/) — 确定性本地 fixture，验证撤回证据、派生计划、naive 对照和监控盲区。
+- [2026-12-26 实跑报告](docs/reports/2026-12-26-revoked-plan-lineage.md) — 结果和证据边界。
+
 ## 其它
 
 - [metrics.md](metrics.md) — 量化账本，每行挂口径
