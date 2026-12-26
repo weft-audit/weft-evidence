@@ -1,0 +1,29 @@
+{
+  "issue": "openai/codex#56316",
+  "version": "0.180.0",
+  "platform": "macOS arm64",
+  "transport": "local 127.0.0.1 Responses fixture",
+  "real_model": false,
+  "run_count": 1,
+  "package_integrity": "npm dist.integrity matched",
+  "codesign": "invalid after extraction",
+  "results": {
+    "same": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "between": {"marker_on_first_continuation": 0, "status": "lost"},
+    "before": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "after": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "plain": {"marker_on_first_continuation": 0, "status": "not_applicable"},
+    "hot": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "quick": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "wait": {"marker_on_first_continuation": 1, "status": "delivered"},
+    "double_restart": {"marker_on_first_continuation": 0, "status": "lost"},
+    "cold": {"marker_on_first_continuation": 0, "status": "lost_on_first_recovery"},
+    "double": {"marker_on_first_continuation": 2, "status": "delivered_twice"}
+  },
+  "limitations": [
+    "The fixture is local-only and does not establish production frequency.",
+    "A second independent 0.180.0 run was not performed.",
+    "The extracted binary failed macOS codesign verification despite matching npm package integrity.",
+    "This artifact contains a reproduction harness, not a fix."
+  ]
+}
