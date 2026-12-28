@@ -1,6 +1,6 @@
 # Lifecycle-Bound Resume Capsules for Lost-History Agent Recovery
 
-Status: publication candidate, not yet uploaded.
+Status: published on GitHub.
 
 ## Problem
 
