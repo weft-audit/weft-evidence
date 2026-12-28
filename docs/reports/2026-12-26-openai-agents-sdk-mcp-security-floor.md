@@ -1,6 +1,6 @@
 # One-page evidence card | OpenAI Agents SDK MCP dependency floor
 
-Status: public-safe candidate, not yet uploaded.
+Status: published on GitHub.
 
 ## Publicly verifiable repair chain
 
